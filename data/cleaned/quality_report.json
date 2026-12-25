@@ -1,0 +1,185 @@
+{
+  "raw_sha256": "910a32c684435a8cc4d75e55abe2c6b8a1ba4af0724b06d3ca4dc9c76ce8a1a3",
+  "before": {
+    "rows": 111069,
+    "columns": 52,
+    "exact_duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "null_cells": 1960781,
+    "null_counts": {
+      "Unique Key": 0,
+      "Created Date": 0,
+      "Closed Date": 50799,
+      "Agency": 0,
+      "Agency Name": 0,
+      "Complaint Type": 0,
+      "Descriptor": 1,
+      "Location Type": 32021,
+      "Incident Zip": 12255,
+      "Incident Address": 26628,
+      "Street Name": 26630,
+      "Cross Street 1": 26341,
+      "Cross Street 2": 27064,
+      "Intersection Street 1": 91705,
+      "Intersection Street 2": 91703,
+      "Address Type": 8822,
+      "City": 12208,
+      "Landmark": 110974,
+      "Facility Type": 131,
+      "Status": 0,
+      "Due Date": 71830,
+      "Resolution Action Updated Date": 14562,
+      "Community Board": 0,
+      "Borough": 0,
+      "X Coordinate (State Plane)": 12926,
+      "Y Coordinate (State Plane)": 12926,
+      "Park Facility Name": 0,
+      "Park Borough": 0,
+      "School Name": 0,
+      "School Number": 17,
+      "School Region": 545,
+      "School Code": 545,
+      "School Phone Number": 0,
+      "School Address": 0,
+      "School City": 0,
+      "School State": 0,
+      "School Zip": 0,
+      "School Not Found": 72085,
+      "School or Citywide Complaint": 111069,
+      "Vehicle Type": 110970,
+      "Taxi Company Borough": 110952,
+      "Taxi Pick Up Location": 110010,
+      "Bridge Highway Name": 110884,
+      "Bridge Highway Direction": 110884,
+      "Road Ramp": 110885,
+      "Bridge Highway Segment": 110846,
+      "Garage Lot Name": 111020,
+      "Ferry Direction": 111032,
+      "Ferry Terminal Name": 110733,
+      "Latitude": 12926,
+      "Longitude": 12926,
+      "Location": 12926
+    }
+  },
+  "after": {
+    "rows": 111069,
+    "columns": 52,
+    "exact_duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "null_cells": 3070202,
+    "null_counts": {
+      "Unique Key": 0,
+      "Created Date": 0,
+      "Closed Date": 52846,
+      "Agency": 0,
+      "Agency Name": 0,
+      "Complaint Type": 0,
+      "Descriptor": 456,
+      "Location Type": 32047,
+      "Incident Zip": 12280,
+      "Incident Address": 26628,
+      "Street Name": 26637,
+      "Cross Street 1": 26341,
+      "Cross Street 2": 27064,
+      "Intersection Street 1": 91705,
+      "Intersection Street 2": 91703,
+      "Address Type": 8822,
+      "City": 12215,
+      "Landmark": 110974,
+      "Facility Type": 91965,
+      "Status": 0,
+      "Due Date": 71830,
+      "Resolution Action Updated Date": 14562,
+      "Community Board": 7107,
+      "Borough": 7107,
+      "X Coordinate (State Plane)": 12926,
+      "Y Coordinate (State Plane)": 12926,
+      "Park Facility Name": 110434,
+      "Park Borough": 7107,
+      "School Name": 110434,
+      "School Number": 110455,
+      "School Region": 110979,
+      "School Code": 110979,
+      "School Phone Number": 110557,
+      "School Address": 110434,
+      "School City": 110434,
+      "School State": 110434,
+      "School Zip": 110434,
+      "School Not Found": 72085,
+      "Vehicle Type": 110970,
+      "Taxi Company Borough": 110952,
+      "Taxi Pick Up Location": 110010,
+      "Bridge Highway Name": 110884,
+      "Bridge Highway Direction": 110884,
+      "Road Ramp": 110889,
+      "Bridge Highway Segment": 110850,
+      "Garage Lot Name": 111020,
+      "Ferry Direction": 111045,
+      "Ferry Terminal Name": 111013,
+      "Latitude": 12926,
+      "Longitude": 12926,
+      "Location": 12926,
+      "possible_duplicate": 0
+    }
+  },
+  "dropped_rows": {
+    "exact_duplicate": 0,
+    "missing_required_field": 0,
+    "conflicting_duplicate_id": 0,
+    "invalid_created_date": 0
+  },
+  "modifications": {
+    "whitespace_normalized": {
+      "cells": 3683,
+      "rows": 3188
+    },
+    "placeholder_to_null": {
+      "cells": 1218426,
+      "rows": 111069
+    },
+    "category_uppercased": {
+      "cells": 12635,
+      "rows": 12635
+    },
+    "category_variant_merged": {
+      "cells": 790,
+      "rows": 790
+    },
+    "zip_invalid_to_null": {
+      "cells": 17,
+      "rows": 17
+    },
+    "zip_truncated_to_5_digits": {
+      "cells": 5,
+      "rows": 5
+    },
+    "date_unparseable_to_null": {
+      "cells": 0,
+      "rows": 0
+    },
+    "date_out_of_range_to_null": {
+      "cells": 3,
+      "rows": 3
+    },
+    "closed_before_created_to_null": {
+      "cells": 2044,
+      "rows": 2044
+    },
+    "date_reformatted_to_iso": {
+      "cells": 305038,
+      "rows": 111069
+    },
+    "coordinates_out_of_range_to_null": {
+      "cells": 0,
+      "rows": 0
+    }
+  },
+  "columns_dropped_entirely_empty": [
+    "School or Citywide Complaint"
+  ],
+  "columns_added": [
+    "possible_duplicate"
+  ],
+  "rows_with_any_modification": 111069,
+  "rows_flagged_possible_duplicate": 17582
+}
